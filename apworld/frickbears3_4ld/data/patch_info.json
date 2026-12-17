@@ -1,0 +1,10 @@
+{
+  "versions": [
+    {
+      "game_version": "2.2.4",
+      "patch": "fb3_ap_2.2.4.bsdiff4",
+      "vanilla_sha256": "fe7ec56f1efebc0ba861a6de2fd1ec8d4d6363b534a11245ddd81c1b22d0cba1",
+      "patched_sha256": "984667b8fc40954356a628f384226827e61b3e29874d01e8ffa722d806f3afe9"
+    }
+  ]
+}
